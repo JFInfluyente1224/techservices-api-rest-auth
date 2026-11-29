@@ -1,0 +1,69 @@
+{
+  "info": {
+    "name": "TechServices API Auth - GA7-220501096-AA5-EV01",
+    "description": "Colección de pruebas para los servicios web de Registro e Inicio de Sesión desarrollados por Juan Felipe Castañeda Cortes (SENA ADSO).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Registro de Usuario (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"usuario\": \"jcastaneda\",\n  \"contrasena\": \"Clave2026*\",\n  \"correo\": \"juanfelipecascor@gmail.com\",\n  \"nombre_completo\": \"Juan Felipe Castañeda Cortes\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/registro",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "auth", "registro"]
+        }
+      }
+    },
+    {
+      "name": "2. Inicio de Sesión Correcto - Autenticación Satisfactoria (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"usuario\": \"jcastaneda\",\n  \"contrasena\": \"Clave2026*\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/login",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "auth", "login"]
+        }
+      }
+    },
+    {
+      "name": "3. Inicio de Sesión Incorrecto - Error en Autenticación (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"usuario\": \"jcastaneda\",\n  \"contrasena\": \"ClaveErronea999\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/login",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "auth", "login"]
+        }
+      }
+    }
+  ]
+}

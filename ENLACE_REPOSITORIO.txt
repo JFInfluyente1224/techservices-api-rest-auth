@@ -1,0 +1,23 @@
+================================================================================
+CONTROL DE VERSIONAMIENTO GIT Y ENLACE DEL REPOSITORIO
+================================================================================
+Proyecto Formativo: Construcción de software integrador de tecnologías orientadas a servicios (TechServices)
+Evidencia: GA7-220501096-AA5-EV01 - Diseño y desarrollo de servicios web - caso (API REST Auth)
+Aprendiz: Juan Felipe Castañeda Cortes
+Programa: Análisis y Desarrollo de Software (ADSO) - SENA
+
+ENLACE DEL REPOSITORIO REMOTO (GITHUB):
+https://github.com/JFInfluyente1224/techservices-api-rest-auth
+
+ESTRUCTURA DE RAMAS Y COMMITS APLICADA EN GIT:
+- Rama principal: main (versión estable de la API REST)
+- Rama de desarrollo: develop (integración de controladores y middlewares)
+- Rama de característica: feature/api-registro-login
+
+HISTORIAL DE COMMITS DOCUMENTADO:
+1. feat(init): inicialización del proyecto Node.js/Express y estructura de carpetas API
+2. feat(database): creación de script SQL techservices_auth_db y pool de conexión MySQL
+3. feat(middleware): validación de campos obligatorios en peticiones JSON
+4. feat(auth): codificación comentada de endpoints POST /registro y POST /login con bcrypt
+5. docs(api): documentación técnica de endpoints y colección de pruebas Postman
+================================================================================
